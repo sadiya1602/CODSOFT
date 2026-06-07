@@ -1,0 +1,293 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#fff7f0;
+    color:#6d4c41;
+}
+
+/* Navbar */
+
+nav{
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+    background:#ffd9c7;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#ff7043;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#6d4c41;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#ff8a65;
+}
+
+/* Hero */
+
+.hero{
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    background:
+linear-gradient(
+rgba(255,247,240,.4),
+rgba(255,247,240,.4)),
+url("hero.jpg");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content h1{
+    font-size:42px;
+    color:#ff7043;
+    margin-bottom:15px;
+    line-height:1.2;
+}
+
+.hero-content p{
+    font-size:18px;
+    line-height:1.7;
+    margin-bottom:20px;
+    color:#5d4037;
+}
+.hero-content{
+    max-width:700px;
+    margin:auto;
+    background:rgba(255,255,255,0.55);
+    padding:25px;
+    border-radius:20px;
+}
+.btn{
+    display:inline-block;
+    padding:14px 35px;
+
+    background:#ff8a65;
+    color:white;
+
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#ff7043;
+    transform:scale(1.05);
+}
+
+/* Collection */
+
+.collection{
+    padding:80px 8%;
+    text-align:center;
+    background:#fff7f0;
+}
+
+.collection h2{
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.products{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:300px;
+    background:white;
+    color:#6d4c41;
+
+    border-radius:12px;
+    overflow:hidden;
+
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+box-shadow:0 10px 25px rgba(255,138,101,.3);
+}
+
+.card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin-top:15px;
+}
+
+.card p{
+    padding:15px;
+}
+
+/* About */
+
+.about{
+    padding:80px 12%;
+    text-align:center;
+}
+
+.about h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.about p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* Contact */
+
+.contact{
+    padding:80px 8%;
+    text-align:center;
+    background:#ffe8db;
+}
+
+.contact h2{
+    font-size:40px;
+    margin-bottom:30px;
+}
+
+form{
+    max-width:600px;
+    margin:auto;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+
+    border:1px solid #ffb38a;
+    border-radius:5px;
+}
+
+button{
+    padding:15px 35px;
+
+    background:#ff8a65;
+color:white;
+    border:none;
+
+    cursor:pointer;
+    border-radius:5px;
+
+    font-weight:bold;
+}
+
+/* Footer */
+
+footer{
+    background:#ffd9c7;
+    color:#6d4c41;
+    text-align:center;
+    padding:20px;
+}
+
+/* Mobile Responsive */
+
+@media(max-width:768px){
+
+    .hero-content h1{
+    font-size:32px;
+}
+
+.hero-content p{
+    font-size:15px;
+}
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+}
+.features,
+.reviews{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.features h2,
+.reviews h2{
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.feature-box,
+.review-container{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.feature-card,
+.review-card{
+    width:280px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.review-card img{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+.feature-card:hover,
+.review-card:hover{
+    transform:translateY(-8px);
+    transition:.3s;
+}
